@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Happy Birthday, Keyu 💖 | Athereal Luxury Experience</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+  
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 3D WebGL Organic Ambient Background Shader Canvas -->
+  <canvas id="ambient-shader-canvas"></canvas>
+
+  <!-- Interactive Sparkle Particles Layer Canvas -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Fullscreen Confetti Explosion Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Dedicated Fireworks Celebration Canvas -->
+  <canvas id="fireworks-canvas"></canvas>
+
+  <!-- Floating Hearts Layer Container -->
+  <div id="floating-hearts-container" class="floating-hearts-container"></div>
+
+  <!-- App Wrapper -->
+  <div class="app-container">
+
+    <!-- Top Navigation / Status Header -->
+    <header class="top-header">
+      <div class="brand-badge">
+        <span>Athereal</span>
+        <span style="font-size: 0.9rem; color: #d4af37;">✨</span>
+      </div>
+      <button id="music-toggle" class="music-toggle-btn" title="Toggle Ambient Birthday Melody" aria-label="Toggle Music">
+        <span class="material-symbols-outlined">music_note</span>
+      </button>
+    </header>
+
+    <!-- PAGE 1: 🎈 6-BALLOON POPPING SURPRISE GATEKEEPER VIEW -->
+    <div id="page-1" class="page-view active">
+      <section id="section-balloons" class="section-card balloon-card-glow" style="margin-top: 10px;">
+        
+        <!-- Celebration Burst Overlay Glow Ring -->
+        <div id="balloon-aura-glow" class="balloon-aura-glow"></div>
+
+        <!-- Top Header Card -->
+        <div class="balloon-header-card">
+          <h2 class="balloon-main-title">🎈 Pop All 6 Balloons to Unlock Keyu's Birthday Surprise 🎈</h2>
+          <div id="balloon-counter" class="balloon-counter-badge">0/6 Balloons Popped</div>
+          <div id="balloon-toast" class="balloon-toast-msg" style="font-family: var(--font-script); font-size: 1.4rem; color: #8c3858; margin-top: 6px;">Tap balloons to pop for Keyu! ✨</div>
+        </div>
+
+        <!-- 6 Floating Balloons (Pink, Purple, Blue, Yellow, White, Rose Gold) -->
+        <div class="balloons-container">
+          
+          <!-- Balloon 1: Pink -->
+          <div class="balloon-wrapper" data-index="0" title="Pop Me!">
+            <div class="balloon-body balloon-pink"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+          <!-- Balloon 2: Purple -->
+          <div class="balloon-wrapper" data-index="1" title="Pop Me!">
+            <div class="balloon-body balloon-purple"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+          <!-- Balloon 3: Blue -->
+          <div class="balloon-wrapper" data-index="2" title="Pop Me!">
+            <div class="balloon-body balloon-blue"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+          <!-- Balloon 4: Yellow -->
+          <div class="balloon-wrapper" data-index="3" title="Pop Me!">
+            <div class="balloon-body balloon-yellow"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+          <!-- Balloon 5: White -->
+          <div class="balloon-wrapper" data-index="4" title="Pop Me!">
+            <div class="balloon-body balloon-white"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+          <!-- Balloon 6: Rose Gold -->
+          <div class="balloon-wrapper" data-index="5" title="Pop Me!">
+            <div class="balloon-body balloon-rose-gold"></div>
+            <div class="balloon-string"></div>
+          </div>
+
+        </div>
+
+        <!-- Continue Button (Locked until all 6 balloons popped) -->
+        <button id="balloon-continue-btn" class="btn-luxury-primary continue-btn disabled" disabled style="margin-top: 18px; width: 100%;">
+          <span class="btn-shimmer-beam"></span>
+          <span id="continue-btn-text">Pop All 6 Balloons</span>
+          <span id="continue-btn-icon" class="btn-icon">🔒</span>
+        </button>
+
+      </section>
+    </div>
+
+    <!-- PAGE 2: 🎁 LUXURY BIRTHDAY EXPERIENCE VIEW (Strictly Locked Until Unlocked) -->
+    <div id="page-2" class="page-view locked-page" aria-hidden="true">
+      
+      <!-- SECTION 1: HERO ENTRANCE CARD -->
+      <section id="section-hero" class="section-card">
+        
+        <!-- Floating Decorative SVG Butterflies -->
+        <svg class="butterfly butterfly-left" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 25C20 15 5 10 5 25C5 35 20 30 25 25Z" fill="#f8c8dc" fill-opacity="0.85"/>
+          <path d="M25 25C30 15 45 10 45 25C45 35 30 30 25 25Z" fill="#e1e1f5" fill-opacity="0.85"/>
+          <path d="M25 25C22 32 12 40 18 45C22 48 24 38 25 25Z" fill="#b76e79" fill-opacity="0.7"/>
+          <path d="M25 25C28 32 38 40 32 45C28 48 26 38 25 25Z" fill="#b76e79" fill-opacity="0.7"/>
+          <circle cx="25" cy="25" r="2" fill="#d4af37"/>
+        </svg>
+
+        <svg class="butterfly butterfly-right" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 25C20 15 5 10 5 25C5 35 20 30 25 25Z" fill="#e1e1f5" fill-opacity="0.85"/>
+          <path d="M25 25C30 15 45 10 45 25C45 35 30 30 25 25Z" fill="#f8c8dc" fill-opacity="0.85"/>
+          <path d="M25 25C22 32 12 40 18 45C22 48 24 38 25 25Z" fill="#b76e79" fill-opacity="0.7"/>
+          <path d="M25 25C28 32 38 40 32 45C28 48 26 38 25 25Z" fill="#b76e79" fill-opacity="0.7"/>
+          <circle cx="25" cy="25" r="2" fill="#d4af37"/>
+        </svg>
+
+        <!-- Main Title -->
+        <h1 class="hero-title">
+          Happy Birthday,<br />
+          Keyu <span class="heart-accent">💖</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle">
+          Today is all about celebrating Keyu — the most amazing best friend in my life!
+        </p>
+
+        <!-- 3D Luxury Birthday Cake Visual -->
+        <div class="cake-wrapper">
+          <div class="cake-glow-ring"></div>
+          <img src="assets/images/cake.png" alt="Luxury Birthday Cake" class="cake-img" />
+        </div>
+
+        <!-- Action CTA Button -->
+        <button id="open-surprise-btn" class="btn-luxury-primary">
+          <span>Open Your Surprise, Keyu</span>
+          <span style="font-size: 1.2rem;">🎁</span>
+        </button>
+
+        <!-- Scroll Indicator -->
+        <div>
+          <div id="scroll-indicator" class="scroll-indicator" title="Scroll down">
+            <span class="material-symbols-outlined">expand_more</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SECTION 2: A SPECIAL MESSAGE CARD -->
+      <section id="section-message" class="section-card" style="margin-top: 32px;">
+        
+        <!-- Section Title -->
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>A Special Message for Keyu</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <!-- Glowing Metallic Glass Message Frame -->
+        <div class="message-glow-frame">
+          <span class="message-quote-icon">“</span>
+          
+          <p class="message-body-text">
+            Keyu, you are not just my best friend, you are my happy place, my biggest support, and my forever person. Thank you for being in my life and making every moment so beautiful.
+          </p>
+
+          <!-- Deep Heartfelt Expandable Note -->
+          <div id="expandable-note" class="expandable-note">
+            <p>
+              Keyu, from late-night conversations to spontaneous trips and endless laughter, having you as my best friend is the greatest blessing. You possess a rare, glowing heart that lights up every room.
+            </p>
+            <p>
+              I hope your birthday is filled with unbounded magic, sweet surprises, and all the love you deserve, Keyu! 🌟✨
+            </p>
+          </div>
+
+          <!-- Floral Decorative Ornament -->
+          <svg class="floral-ornament" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M80 20C65 15 50 22 30 20C10 18 0 20 0 20" stroke="#b76e79" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M80 20C95 15 110 22 130 20C150 18 160 20 160 20" stroke="#b76e79" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="80" cy="20" r="5" fill="#f8c8dc" stroke="#b76e79" stroke-width="1.5"/>
+            <circle cx="80" cy="20" r="2" fill="#d4af37"/>
+            <path d="M72 15C74 10 80 8 80 8C80 8 86 10 88 15" stroke="#b76e79" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M72 25C74 30 80 32 80 32C80 32 86 30 88 25" stroke="#b76e79" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+
+        </div>
+
+        <!-- Action Button -->
+        <button id="read-more-btn" class="btn-luxury-secondary">
+          <span>Read More</span>
+          <span>💖</span>
+        </button>
+
+        <!-- Decorative Floating Butterfly -->
+        <svg class="butterfly" style="bottom: 12px; right: 12px; transform: scale(0.8);" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 25C20 15 5 10 5 25C5 35 20 30 25 25Z" fill="#f8c8dc" fill-opacity="0.85"/>
+          <path d="M25 25C30 15 45 10 45 25C45 35 30 30 25 25Z" fill="#e1e1f5" fill-opacity="0.85"/>
+          <circle cx="25" cy="25" r="2" fill="#d4af37"/>
+        </svg>
+
+      </section>
+
+      <!-- SECTION 3: MEMORY GALLERY CARD -->
+      <section id="section-gallery" class="section-card" style="margin-top: 32px;">
+        
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>Memory Gallery</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <p class="gallery-subtitle">Some of our best moments together with Keyu</p>
+
+        <!-- Clothesline Hanging Grid -->
+        <div class="clothesline-container">
+          
+          <!-- Clothesline SVG Wire -->
+          <svg class="clothesline-string" viewBox="0 0 400 20" preserveAspectRatio="none">
+            <path d="M0 5 Q 100 15, 200 8 T 400 5" stroke="#b76e79" stroke-width="1.8" fill="none" opacity="0.65"/>
+          </svg>
+
+          <div class="polaroid-grid">
+            
+            <!-- Polaroid 1 -->
+            <div class="polaroid-card" data-title="Sunset Talks with Keyu" data-desc="Forever Memories & Golden Hour Glow with Keyu 🌅">
+              <div class="clothespin-heart">♥</div>
+              <div class="polaroid-img-wrapper" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%); display: flex; align-items: center; justify-content: center;">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#8c3858" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="5" fill="#ffd700" stroke="#b76e79"/>
+                  <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                </svg>
+              </div>
+              <div class="polaroid-caption">
+                <h3 class="polaroid-title">Sunset Talks</h3>
+                <p class="polaroid-desc">With Keyu 🌅</p>
+              </div>
+              <span class="polaroid-heart-badge">💖</span>
+            </div>
+
+            <!-- Polaroid 2 -->
+            <div class="polaroid-card" data-title="Crazy Moments with Keyu" data-desc="Endless Laughter & Pure Joy with Keyu 😂✨">
+              <div class="clothespin-heart">♥</div>
+              <div class="polaroid-img-wrapper" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); display: flex; align-items: center; justify-content: center;">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#5c5d6e" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="9" fill="#ffffff" stroke="#626374"/>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"/>
+                  <line x1="9" y1="9" x2="9.01" y2="9" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="15" y1="9" x2="15.01" y2="9" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="polaroid-caption">
+                <h3 class="polaroid-title">Crazy Moments</h3>
+                <p class="polaroid-desc">With Keyu 😂</p>
+              </div>
+              <span class="polaroid-heart-badge">💖</span>
+            </div>
+
+            <!-- Polaroid 3 -->
+            <div class="polaroid-card" data-title="Best Trips with Keyu" data-desc="Adventure Together with Keyu & Ocean Waves 🏖️">
+              <div class="clothespin-heart">♥</div>
+              <div class="polaroid-img-wrapper" style="background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); display: flex; align-items: center; justify-content: center;">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#795465" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div class="polaroid-caption">
+                <h3 class="polaroid-title">Best Trips</h3>
+                <p class="polaroid-desc">With Keyu 🏖️</p>
+              </div>
+              <span class="polaroid-heart-badge">💖</span>
+            </div>
+
+            <!-- Polaroid 4 -->
+            <div class="polaroid-card" data-title="Forever Best Friends" data-desc="Keyu & Me — Always & Forever By Your Side 👭💗">
+              <div class="clothespin-heart">♥</div>
+              <div class="polaroid-img-wrapper" style="background: linear-gradient(135deg, #fdcbf1 0%, #e6deed 100%); display: flex; align-items: center; justify-content: center;">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="#e25875" stroke="#b76e79" stroke-width="1">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+              </div>
+              <div class="polaroid-caption">
+                <h3 class="polaroid-title">Keyu & Me</h3>
+                <p class="polaroid-desc">Forever Besties 👭</p>
+              </div>
+              <span class="polaroid-heart-badge">💖</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Pagination Dot Indicators -->
+        <div style="display: flex; justify-content: center; gap: 8px; margin-top: 24px;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background: #e25875;"></span>
+          <span style="width: 8px; height: 8px; border-radius: 50%; background: rgba(226, 88, 117, 0.3);"></span>
+          <span style="width: 8px; height: 8px; border-radius: 50%; background: rgba(226, 88, 117, 0.3);"></span>
+        </div>
+
+      </section>
+
+      <!-- Lightbox Zoom Modal for Polaroids -->
+      <div id="memory-modal" class="modal-overlay">
+        <div class="modal-content-card">
+          <button id="modal-close" class="modal-close-btn">✕</button>
+          <img id="modal-img" src="" alt="Memory Zoom" class="modal-img" />
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+          <button id="modal-like-btn" class="modal-like-btn">
+            <span>💖 Love This Memory With Keyu</span>
+            <span>(<span id="like-count">99</span>)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- SECTION 4: OUR JOURNEY / TIMELINE CARD -->
+      <section id="section-journey" class="section-card" style="margin-top: 32px;">
+        
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>Our Journey</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <p class="gallery-subtitle">A timeline of beautiful memories with Keyu</p>
+
+        <!-- Vertical Timeline Component -->
+        <div class="timeline-wrapper">
+          <div class="timeline-track-line"></div>
+
+          <!-- Milestone 1 -->
+          <div class="timeline-item">
+            <div class="timeline-icon-badge">⭐</div>
+            <div class="timeline-card">
+              <div class="timeline-content-text">
+                <h3>First Met Keyu</h3>
+                <p>The unforgettable day we met Keyu and became instant best friends.</p>
+              </div>
+              <span class="timeline-heart-badge">💖</span>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="timeline-item">
+            <div class="timeline-icon-badge">🤪</div>
+            <div class="timeline-card">
+              <div class="timeline-content-text">
+                <h3>Funny Moments</h3>
+                <p>All the silly fights and unforgettable laughter shared with Keyu.</p>
+              </div>
+              <span class="timeline-heart-badge">💖</span>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="timeline-item">
+            <div class="timeline-icon-badge">✈️</div>
+            <div class="timeline-card">
+              <div class="timeline-content-text">
+                <h3>Adventures with Keyu</h3>
+                <p>All the trips, crazy plans and beautiful places explored with Keyu.</p>
+              </div>
+              <span class="timeline-heart-badge">💖</span>
+            </div>
+          </div>
+
+          <!-- Milestone 4 -->
+          <div class="timeline-item">
+            <div class="timeline-icon-badge">🌙</div>
+            <div class="timeline-card">
+              <div class="timeline-content-text">
+                <h3>Future Dreams</h3>
+                <p>Big dreams, bigger plans and endless support for Keyu.</p>
+              </div>
+              <span class="timeline-heart-badge">💖</span>
+            </div>
+          </div>
+
+          <!-- Milestone 5 -->
+          <div class="timeline-item">
+            <div class="timeline-icon-badge">💖</div>
+            <div class="timeline-card">
+              <div class="timeline-content-text">
+                <h3>Best Wishes for Keyu</h3>
+                <p>Wishing Keyu all the happiness, health and magic the world can offer!</p>
+              </div>
+              <span class="timeline-heart-badge">💖</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Quote Box at Bottom -->
+        <div class="journey-quote-frame">
+          <p>"Good friends make life better, and a best friend like Keyu makes life unforgettable."</p>
+        </div>
+
+        <!-- Decorative Floating Butterfly -->
+        <svg class="butterfly" style="bottom: 16px; right: 12px; transform: scale(0.8);" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 25C20 15 5 10 5 25C5 35 20 30 25 25Z" fill="#f8c8dc" fill-opacity="0.85"/>
+          <path d="M25 25C30 15 45 10 45 25C45 35 30 30 25 25Z" fill="#e1e1f5" fill-opacity="0.85"/>
+          <circle cx="25" cy="25" r="2" fill="#d4af37"/>
+        </svg>
+
+      </section>
+
+      <!-- SECTION 5: MAKE A WISH & CANDLE BLOWING CARD -->
+      <section id="section-wish" class="section-card" style="margin-top: 32px;">
+        
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>Make a Wish, Keyu</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <p class="gallery-subtitle">Keyu, blow the candles and make your wish come true!</p>
+
+        <!-- Cake Visual with Interactive Lit Candles -->
+        <div class="wish-cake-wrapper">
+          
+          <!-- Lit Flickering Candles Overlay -->
+          <div class="candles-overlay">
+            <!-- Candle 1 -->
+            <div class="candle-item">
+              <div class="smoke-particle"></div>
+              <div class="candle-flame"></div>
+            </div>
+            <!-- Candle 2 -->
+            <div class="candle-item">
+              <div class="smoke-particle"></div>
+              <div class="candle-flame"></div>
+            </div>
+            <!-- Candle 3 -->
+            <div class="candle-item">
+              <div class="smoke-particle"></div>
+              <div class="candle-flame"></div>
+            </div>
+            <!-- Candle 4 -->
+            <div class="candle-item">
+              <div class="smoke-particle"></div>
+              <div class="candle-flame"></div>
+            </div>
+          </div>
+
+          <div class="cake-glow-ring"></div>
+          <img src="assets/images/cake.png" alt="Make a Wish Birthday Cake" class="cake-img" />
+        </div>
+
+        <!-- Blow Candles Action CTA -->
+        <button id="blow-candles-btn" class="btn-luxury-primary" style="margin-bottom: 20px;">
+          <span>Blow Candles, Keyu</span>
+          <span>🪄</span>
+        </button>
+
+        <!-- Integrated Floating Audio Player Widget -->
+        <div class="inline-audio-bar">
+          <div class="inline-audio-info">
+            <div id="inline-audio-disc" class="audio-icon-disc">🎵</div>
+            <div class="audio-track-details">
+              <h4>Happy Birthday, Keyu!</h4>
+              <p>Tap to play melody</p>
+            </div>
+          </div>
+          <button id="inline-play-btn" class="audio-play-btn" aria-label="Play Music">
+            <span class="material-symbols-outlined">play_arrow</span>
+          </button>
+        </div>
+
+      </section>
+
+      <!-- SECTION 6: A SPECIAL SURPRISE & GIFT UNBOXING CARD -->
+      <section id="section-surprise" class="section-card" style="margin-top: 32px;">
+        
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>A Special Surprise</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <p class="gallery-subtitle">Something special just for Keyu!</p>
+
+        <!-- Closed 3D Luxury Gift Box -->
+        <div id="closed-gift-box">
+          <div class="gift-box-wrapper">
+            <div class="cake-glow-ring"></div>
+            <img src="assets/images/gift_box.png" alt="Luxury Birthday Gift Box" class="gift-box-img" />
+          </div>
+
+          <button id="open-gift-btn" class="btn-luxury-primary">
+            <span>Open Keyu's Gift</span>
+            <span>🎁</span>
+          </button>
+        </div>
+
+        <!-- Revealed Inner Birthday Note Card -->
+        <div id="revealed-gift-card" class="revealed-gift-card">
+          <h3 class="revealed-gift-title">A Message From My Heart for Keyu 💖</h3>
+          <p class="revealed-gift-text">
+            Keyu, you are one of the most beautiful souls I have ever known. May your life be filled with love, happiness, and countless blessings. Today is your day Keyu — enjoy it to the fullest! 🌸✨
+          </p>
+
+          <!-- Floral Decorative Ornament -->
+          <svg class="floral-ornament" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M80 20C65 15 50 22 30 20C10 18 0 20 0 20" stroke="#b76e79" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M80 20C95 15 110 22 130 20C150 18 160 20 160 20" stroke="#b76e79" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="80" cy="20" r="5" fill="#f8c8dc" stroke="#b76e79" stroke-width="1.5"/>
+            <circle cx="80" cy="20" r="2" fill="#d4af37"/>
+          </svg>
+        </div>
+
+      </section>
+
+      <!-- SECTION 7A: FINAL WISHES CARD -->
+      <section id="section-wishes-final" class="section-card" style="margin-top: 32px;">
+        
+        <h2 class="section-badge-title">
+          <span class="heart-bullet">♥</span>
+          <span>Final Wishes for Keyu</span>
+          <span class="heart-bullet">♥</span>
+        </h2>
+
+        <span class="message-quote-icon">“</span>
+
+        <p class="final-wishes-text">
+          Keyu, may your life always be filled with happiness, laughter, success, and endless beautiful memories.
+        </p>
+
+        <p class="final-wishes-text">
+          Thank you, Keyu, for being the best friend anyone could ever ask for.
+        </p>
+
+        <p class="final-wishes-highlight">
+          Happy Birthday, Keyu! 💖🎂✨
+        </p>
+
+        <button id="forever-friends-btn" class="btn-luxury-primary" style="margin-bottom: 12px;">
+          <span>Keyu & Me Forever</span>
+          <span>💖</span>
+        </button>
+
+        <!-- Floating Decorative SVG Butterfly -->
+        <svg class="butterfly" style="bottom: 12px; left: 16px; transform: scale(0.8);" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 25C20 15 5 10 5 25C5 35 20 30 25 25Z" fill="#f8c8dc" fill-opacity="0.85"/>
+          <path d="M25 25C30 15 45 10 45 25C45 35 30 30 25 25Z" fill="#e1e1f5" fill-opacity="0.85"/>
+          <circle cx="25" cy="25" r="2" fill="#d4af37"/>
+        </svg>
+
+      </section>
+
+      <!-- SECTION 7B: DREAMY NEON NIGHT SKY GRAND FINALE CARD -->
+      <section id="neon-sky-card" class="neon-sky-card">
+        
+        <!-- Hanging Star Pendants & Crescent Moon SVG Overlay -->
+        <svg class="moon-star-decor" viewBox="0 0 400 80" fill="none" preserveAspectRatio="none">
+          <path d="M60 0V45" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
+          <polygon points="60,52 62,46 68,46 63,50 65,56 60,52 55,56 57,50 52,46 58,46" fill="#ffd700"/>
+          
+          <path d="M340 0V35" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
+          <polygon points="340,42 342,36 348,36 343,40 345,46 340,42 335,46 337,40 332,36 338,36" fill="#ffd700"/>
+
+          <path d="M200 0V25" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
+          <polygon points="200,32 202,26 208,26 203,30 205,36 200,32 195,36 197,30 192,26 198,26" fill="#ffd700"/>
+
+          <path d="M300 0V15" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.8"/>
+          <path d="M300 35C292 35 285 28 285 20C285 15 288 11 292 8C289 10 287 14 287 18C287 25 292 30 299 30C301 30 304 29 306 28C303 32 298 35 293 35Z" fill="#ffecb3"/>
+        </svg>
+
+        <!-- Neon Illuminated Sign Title -->
+        <div class="neon-title-container">
+          <h2 class="neon-glow-text">
+            Keyu<br />
+            Best<br />
+            Friends<br />
+            Forever
+          </h2>
+          <div class="neon-heart-icon">💖</div>
+        </div>
+
+        <!-- Floating Soft Cloud Silhouettes at Base -->
+        <svg class="clouds-decor-wrapper" viewBox="0 0 500 100" fill="none" preserveAspectRatio="none">
+          <path d="M0 100 C50 60, 120 70, 160 100 C200 65, 300 50, 360 100 C420 70, 480 80, 500 100 Z" fill="#ffffff" fill-opacity="0.15"/>
+          <path d="M0 100 C80 70, 150 80, 220 100 C280 75, 380 60, 440 100 C470 85, 490 90, 500 100 Z" fill="#ffffff" fill-opacity="0.25"/>
+        </svg>
+
+        <!-- Grand Finale Footer Bar -->
+        <footer class="neon-footer-bar">
+          <p class="neon-footer-text">
+            <span>Made with Love for My Best Friend Keyu</span>
+            <span>💖</span>
+          </p>
+        </footer>
+
+      </section>
+
+    </div>
+
+  </div>
+
+  <!-- LOADING ANIMATION POPUP MODAL -->
+  <div id="loading-overlay" class="loading-overlay hidden" aria-live="polite" role="dialog" aria-label="Preparing Keyu's surprise">
+    <div class="loading-popup-card">
+      <div class="loading-sparkles-ring">
+        <div class="loading-spinner"></div>
+        <span class="loading-center-emoji">🎁</span>
+      </div>
+      <h3 class="loading-popup-title">Preparing Keyu's special birthday surprise...</h3>
+      <div class="loading-progress-track">
+        <div id="loading-progress-bar" class="loading-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Application Logic -->
+  <script src="js/app.js"></script>
+</body>
+</html>
